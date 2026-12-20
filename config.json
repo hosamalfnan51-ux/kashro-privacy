@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "monetization_active": false,
+  "free_product_limit": 50,
+  "free_studio_exports_limit": 3,
+  "grandfather_before_iso": "2027-02-20T00:00:00Z",
+  "grandfather_grants_pro": true,
+  "pro_monthly_sku": "kashro_pro_monthly",
+  "pro_yearly_sku": "kashro_pro_yearly",
+  "display_monthly_price_ar": "59 ج.م / شهرياً",
+  "display_yearly_price_ar": "499 ج.م / سنوياً",
+  "display_monthly_price_en": "$2.99 / month",
+  "display_yearly_price_en": "$19.99 / year",
+  "promo_banner_ar": "هدية الإطلاق: جميع ميزات كاشرو Pro مفتوحة مجاناً لفترة محدودة!",
+  "promo_banner_en": "Launch Gift: All KASHRO Pro features are unlocked FREE for a limited time!"
+}
